@@ -21,10 +21,10 @@ export default function HomePage() {
       <main id="main-content">
         <HeroSection />
        <FeaturedTours />
-         {/* <WhyChooseUs />
-        <PopularDestinations />
-        <Testimonials />
-        <Newsletter /> */}
+     <WhyChooseUs />
+          <PopularDestinations />
+           <Testimonials />
+     <Newsletter /> 
       </main>
     </>
   );
